@@ -1,0 +1,9 @@
+# The 88 MB source extract is not published
+*.csv
+
+# macOS
+.DS_Store
+
+# Tableau lock and temp files
+*.lck
+*.tmp
