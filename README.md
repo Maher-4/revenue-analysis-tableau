@@ -2,10 +2,15 @@
 
 How revenue is distributed across customer gender, age range, region, state, product category, month and payment method.
 
+![Dashboard](images/dashboard.png)
+
+The dashboard, as built in Tableau.
+
 ## What is in this repo
 
 ```
 Revenue_Analysis.twb   the Tableau workbook: eight worksheets and the dashboard built on them
+images/dashboard.png   a screenshot of the dashboard
 ```
 
 The worksheets are:
@@ -31,7 +36,7 @@ A `.twb` file stores the workbook definition only; the data stays in the CSV. To
 
 ## What it answers
 
-Revenue concentration by customer segment and by geography, the monthly shape of the year, and which payment methods carry the money. The workbook carries 36 categorical filters across its worksheets, on fields including region, state, gender, category and month, so the dashboard can be read by segment and by geography rather than only in total.
+Revenue concentration by customer segment and by geography, the monthly shape of the year, and which payment methods carry the money. The screenshot above is the dashboard with all eight panels in place: region, gender, age range, a state map, month, category by gender and payment method, with the total in the top right corner. The workbook carries 36 categorical filters across its worksheets, on fields including region, state, gender, category and month, so the dashboard can be read by segment and by geography rather than only in total.
 
 ## Opening it
 
